@@ -1,3 +1,5 @@
+`npm i -D @digitalisland/tailwindcss-tailpress`
+
 # Tailwind 4 fork of @jeffreyvr/tailpress
 https://github.com/jeffreyvr/tailwindcss-tailpress
 
