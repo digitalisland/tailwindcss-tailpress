@@ -1,6 +1,6 @@
 {
   "name": "@digitalisland/tailwindcss-tailpress",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Tailwind plugin for TailPress. Updated for Tailwind 4",
   "main": "index.js",
   "keywords": [
