@@ -1,6 +1,6 @@
 `npm i -D @digitalisland/tailwindcss-tailpress`
 
-# Tailwind 4 fork of @jeffreyvr/tailpress
+# Tailwind 4 fork of @jeffreyvr/tailwindcss-tailpress
 https://github.com/jeffreyvr/tailwindcss-tailpress
 
 # Tailwind CSS plugin for TailPress
