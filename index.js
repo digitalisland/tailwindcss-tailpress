@@ -26,43 +26,43 @@ const tailwind = plugin(function ({ addBase, theme }) {
         '.alignfull': {
             margin: `${margin[2] || '0.5rem'} calc(50% - 50vw)`,
             maxWidth: '100vw',
-            '@apply': 'w-screen',
+            '@apply w-screen': {},
         },
         '.alignwide': {
-            '@apply': '-mx-16 my-2',
+            '@apply -mx-16 my-2': {},
             maxWidth: 'var(--breakpoint-xl, 80rem)',
         },
         '.alignnone': {
-            '@apply': 'h-auto max-w-full mx-0',
+            '@apply h-auto max-w-full mx-0': {},
         },
         '.aligncenter': {
             margin: `${margin[2] || '0.5rem'} auto`,
-            '@apply': 'block',
+            '@apply block': {},
         },
         [`@media (min-width: ${screens.sm || '40rem'})`]: {
             '.alignleft:not(.wp-block-button)': {
                 marginRight: margin[2] || '0.5rem',
-                '@apply': 'float-left',
+                '@apply float-left': {},
             },
             '.alignright:not(.wp-block-button)': {
                 marginLeft: margin[2] || '0.5rem',
-                '@apply': 'float-right',
+                '@apply float-right': {},
             },
             '.wp-block-button.alignleft a': {
-                '@apply': 'float-left mr-4',
+                '@apply float-left mr-4': {},
             },
             '.wp-block-button.alignright a': {
-                '@apply': 'float-right ml-4',
+                '@apply float-right ml-4': {},
             },
         },
     };
 
     const imageCaptions = {
         '.wp-caption': {
-            '@apply': 'inline-block',
+            '@apply inline-block': {},
             '& img': {
                 marginBottom: margin[2] || '0.5rem',
-                '@apply': 'leading-none',
+                '@apply leading-none': {},
             },
         },
         '.wp-caption-text': {
